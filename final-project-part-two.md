@@ -29,13 +29,12 @@ I interviewed 2 MAM grad students and one non-Heinz friend who is a lawyer at a 
 Both MAMs agreed the story arc presented was clear, and that each section made sense. MAM Student 1 said they felt the NEA chart was most impactful, with the 2025 dip in funding being very clear. MAM Student 2 liked the visualization of which disciplines lost the most funding in DC. 
 Turning to what felt unclear or unsupported, MAM student 1 still felt unsure what the CAH chart and information was trying to represent in the context of this presentation. MAM Student 2 agreed, and added that they were unsure what my criteria were for choosing Dance Place and Theatre Washington as case studies. 
 Regarding areas where context was lacking, both MAM students agreed that more information about what NEA and CAH grants fund for arts organizations may be helpful for a more general audience. 
-And for any unanswered questions, they both pointed out that they wanted a clearer call to action at the end (which is totally fair as I have not finished that section yet!) 
+And for any unanswered questions, they both pointed out that they wanted a clearer call to action at the end (which is totally fair as I had not finished that section yet!)
+
+The other individual I interviewed, the Lawyer, had less knowledge in regard to arts management but robust nonprofit knowledge. She also wanted more information about what CAH was & how it operates. She also expressed that the narrative as a whole felt a bit disjointed, and could benefit from more narrative connection between sections and perhaps more qualitative data used. This individual also noted the data visualizations from Tableau are formatted strangely and can be difficult to read- which I agree, but I'm not quite sure how to fix that as I am not very Tableau savvy :( 
 
 
 # Identified changes for Part III
-> Document the changes you plan on implementing next week to address any issues identified.  
-
-Text here!
 
 | Research synthesis                       | Anticipated changes for Part III                                                |
 |------------------------------------------|---------------------------------------------------------------------------------|
@@ -43,9 +42,9 @@ Text here!
 | Confusion as to decision criteria for case studies | This seems like a simple fix- I could add a sentence or two as to why I chose to highlight these organizations and be transparent in what my decision criteria is. |
 | More background on how CAH and NEA grants are used | While I already addressed this slightly in the frist research synthesis point, I could similarly add more information about the kind of grants NEA provides, how organizations use them.|
 | Need a clear call to action  | I need to actually build out this part!|
-|            |                                                                                 |
+| Disjointed narrative arc           | I want to further flesh out the connecting paragraphs between sections and see if there are quotes I could pull in to further the emotional impact of the report.                                                                                |
 
-It was really helpful hearing from the MAMs about what was unclear and what needed more context. I have gotten so close to this project, and it is hard to take a step back and analyze what I have created more objectively. 
+It was really helpful hearing from the MAMs and Lawyer friend about what was unclear and what needed more context. I have gotten so close to this project, and it is hard to take a step back and analyze what I have created more objectively. 
 
 
 ## References (all references from Pt 1 used for Shorthand + these new ones) 
