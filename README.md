@@ -11,12 +11,9 @@ Hello! I am Kat, and I am a second year Arts Management student interested in ed
 After graduation, I hope to use the skills from this course to craft narratives around trends in arts education or arts fundraising.
 # Portfolio
 
-## Assignment 3&4: [Critique by Design](critique-by-design)
-For this assignment, make sure you set up and link to a new page.  This page is linking to a new Markdown document called `critique-by-design.md`.  
+## Assignment 3&4: [critique by design](critique-by-design) 
 
 ## Final project
-Here it might be helpful to include a high-level description of your final project. 
 [Part I](final-project-part-one)
 [Part II](final-project-part-two)
-Part III(final-project-part-three)
-
+[Part III](final-project-part-three)
