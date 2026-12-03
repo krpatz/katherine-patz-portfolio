@@ -11,7 +11,7 @@ The audience for my final data story remains mostly the same, but my final versi
 
 
 ## References
-> **You should have already included detailed references on your Shorthand story** - if so, you do not need to list them twice, unless you used additional references for specific to your writeup. Use this section to capture any additional special notes or information necessary. If there is additional information for your shorthand readers that you've placed on this page, link from Shorthand to this page. Make sure to double-check that you aren't using copyright material and that you have added / updated any citations or other content that you used to create your data story.  Make sure you have cited external sources correctly.
+In shorthand! 
 
 ## AI acknowledgements
 I came up with the idea to showcase annual surplus/deficits for Theatre Washington to emphasize the importance of the 15,000 grant, and used Claude to help brainstorm data visualization types and then provide instruction for how to build the visualization I decided on in Tableau. 
