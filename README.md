@@ -1,4 +1,4 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # About me
 Hello! I am Kat, and I am a second year Arts Management student interested in education, programming, and development within visual arts & cultural organizations. Most recently I have worked with Smithsonian Associates and the August Wilson African American Cultural Center with their education & community engagement teams, and am currently the Advancement & Engagement intern with the Frick Pittsburgh. 
