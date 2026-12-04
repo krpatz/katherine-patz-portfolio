@@ -6,6 +6,8 @@ Shorthand Link: https://carnegiemellon.shorthandstories.com/what-the-2025-nea-cu
 # Changes made since Part II
 Since part II, I added in final visualizations and spent a lot of time proofreading my final story. One visualization I changed from a normal bar chart to a stacked bar chart, which helped lend more nuance to the size of the grants/how many organizations were affected. The final visualization that went in was the one illustrating the effects of the grant termination for theatre washington. Since it was a smaller sized grant, I knew I had to highlight financial information from their 990 form to illustrate how even a small grant can impact an organization’s financial standing. In proofreading, I also thought about the cohesion of the images I was selecting, and tried to represent a number of different artistic disciplines in the more visual portion of the narrative. 
 
+Also in my Part II feedback, I received a not about the formatting of my Tableau graphs being off- and I totally agree. I tried moving them to the center of the page, but it still looked off. It is a problem I am unsure on how to fix :( 
+
 ## The audience
 The audience for my final data story remains mostly the same, but my final version turned out more informative than persuasive I think. So perhaps the audience broadened more to individuals in the Washington D.C. area who care about the health and strength of their arts ecosystem and want to be informed, and within that audience would be donors to local D.C. arts organizations. 
 
